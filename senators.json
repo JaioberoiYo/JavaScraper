@@ -1,0 +1,181 @@
+[ {
+  "name" : "Jesse Bjorkman",
+  "title" : "Senator",
+  "position" : "D",
+  "party" : "Republican",
+  "address" : "Nikiski",
+  "phone" : "907-465-2828",
+  "email" : "Senator.Jesse.Bjorkman@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=bjk"
+}, {
+  "name" : "Matt Claman",
+  "title" : "Senator",
+  "position" : "H",
+  "party" : "Democrat",
+  "address" : "Anchorage",
+  "phone" : "907-465-4919",
+  "email" : "Senator.Matt.Claman@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=cla"
+}, {
+  "name" : "Mike Cronk",
+  "title" : "Senator",
+  "position" : "R",
+  "party" : "Republican",
+  "address" : "Tok/Northway",
+  "phone" : "907-465-4527",
+  "email" : "Senator.Mike.Cronk@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=crn"
+}, {
+  "name" : "Forrest Dunbar",
+  "title" : "Senator",
+  "position" : "J",
+  "party" : "Democrat",
+  "address" : "Anchorage",
+  "phone" : "907-465-6944",
+  "email" : "Senator.Forrest.Dunbar@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=dnb"
+}, {
+  "name" : "Cathy Giessel",
+  "title" : "Senator",
+  "position" : "E",
+  "party" : "Republican",
+  "address" : "Anchorage",
+  "phone" : "907-465-4843",
+  "email" : "Senator.Cathy.Giessel@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=gie"
+}, {
+  "name" : "Elvi Gray-Jackson",
+  "title" : "Senator",
+  "position" : "G",
+  "party" : "Democrat",
+  "address" : "Anchorage",
+  "phone" : "907-465-4930",
+  "email" : "Senator.Elvi.Gray-Jackson@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=gra"
+}, {
+  "name" : "Lyman Hoffman",
+  "title" : "Senator",
+  "position" : "S",
+  "party" : "Democrat",
+  "address" : "Bethel",
+  "phone" : "907-465-4453",
+  "email" : "Senator.Lyman.Hoffman@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=hof"
+}, {
+  "name" : "Shelley Hughes",
+  "title" : "Senator",
+  "position" : "M",
+  "party" : "Republican",
+  "address" : "Palmer",
+  "phone" : "907-465-3743",
+  "email" : "Senator.Shelley.Hughes@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=hus"
+}, {
+  "name" : "James Kaufman",
+  "title" : "Senator",
+  "position" : "F",
+  "party" : "Republican",
+  "address" : "Anchorage",
+  "phone" : "907-465-4949",
+  "email" : "Senator.James.Kaufman@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=kau"
+}, {
+  "name" : "Scott Kawasaki",
+  "title" : "Senator",
+  "position" : "P",
+  "party" : "Democrat",
+  "address" : "Fairbanks",
+  "phone" : "907-465-3466",
+  "email" : "Senator.Scott.Kawasaki@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=kaw"
+}, {
+  "name" : "Jesse Kiehl",
+  "title" : "Senator",
+  "position" : "B",
+  "party" : "Democrat",
+  "address" : "Juneau",
+  "phone" : "907-465-4947",
+  "email" : "Senator.Jesse.Kiehl@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=kie"
+}, {
+  "name" : "Kelly Merrick",
+  "title" : "Senator",
+  "position" : "L",
+  "party" : "Republican",
+  "address" : "Eagle River",
+  "phone" : "907-465-3777",
+  "email" : "Senator.Kelly.Merrick@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=mrr"
+}, {
+  "name" : "Robert Myers",
+  "title" : "Senator",
+  "position" : "Q",
+  "party" : "Republican",
+  "address" : "North Pole",
+  "phone" : "907-465-3719",
+  "email" : "Senator.Robert.Myers@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=mye"
+}, {
+  "name" : "Donny Olson",
+  "title" : "Senator",
+  "position" : "T",
+  "party" : "Democrat",
+  "address" : "Golovin",
+  "phone" : "907-465-3707",
+  "email" : "Senator.Donald.Olson@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=ols"
+}, {
+  "name" : "Mike Shower",
+  "title" : "Senator",
+  "position" : "O",
+  "party" : "Republican",
+  "address" : "Wasilla",
+  "phone" : "907-465-6600",
+  "email" : "Senator.Mike.Shower@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=sho"
+}, {
+  "name" : "Bert Stedman",
+  "title" : "Senator",
+  "position" : "A",
+  "party" : "Republican",
+  "address" : "Sitka",
+  "phone" : "907-465-3873",
+  "email" : "Senator.Bert.Stedman@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=smn"
+}, {
+  "name" : "Gary Stevens",
+  "title" : "Senator",
+  "position" : "C",
+  "party" : "Republican",
+  "address" : "Kodiak",
+  "phone" : "907-465-4925",
+  "email" : "Senator.Gary.Stevens@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=stg"
+}, {
+  "name" : "Loki Tobin",
+  "title" : "Senator",
+  "position" : "I",
+  "party" : "Democrat",
+  "address" : "Anchorage",
+  "phone" : "907-465-3704",
+  "email" : "Senator.Loki.Tobin@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=tob"
+}, {
+  "name" : "Bill Wielechowski",
+  "title" : "Senator",
+  "position" : "K",
+  "party" : "Democrat",
+  "address" : "Anchorage",
+  "phone" : "907-465-2435",
+  "email" : "Senator.Bill.Wielechowski@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=wie"
+}, {
+  "name" : "Robert Yundt",
+  "title" : "Senator",
+  "position" : "N",
+  "party" : "Republican",
+  "address" : "Wasilla",
+  "phone" : "907-465-3878",
+  "email" : "Senator.Robert.Yundt@akleg.gov",
+  "url" : "http://www.akleg.gov/basis/Member/Detail/34?code=yun"
+} ]
